@@ -1,0 +1,510 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		070250BCF55AAEC1C2635062 /* PhotoEditingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76F7230A090EED21883542C5 /* PhotoEditingViewController.swift */; };
+		08978E2F6F57D676858ABAFD /* MainInterface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = ACC8C39550D17B48EBB0A925 /* MainInterface.storyboard */; };
+		1F4BFBEA564E063E153CD9A7 /* Photos.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0F4F50E3AB41D02C32287186 /* Photos.framework */; };
+		1FE2F6AE213D79CF6CC17F94 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 86BED172910A7C3B81CFBA4F /* Assets.xcassets */; };
+		2731F2F0509BBE8D33B1B600 /* BWPhotoFiltersApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2D6BB106A1E672E226FA6F2 /* BWPhotoFiltersApp.swift */; };
+		442592EE201F1665ADFE6953 /* PhotoFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C20A40FFFFDCA792E939067 /* PhotoFilter.swift */; };
+		47ACD1F4CD556361F6258CA1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E851A5256C6BAE48CDDC5BB1 /* ContentView.swift */; };
+		61E67EEE2319E8ABF6CE5626 /* BWPhotoFiltersExt.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0B43C685235A3AACEC4BC503 /* BWPhotoFiltersExt.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		67FD08A0101E6CA41DABBC45 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5EAFF7F7F0B16792DE5BCA39 /* Assets.xcassets */; };
+		6AB7AE05500F8D64775C341A /* PhotosUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7687741ADAFBB987AA38445B /* PhotosUI.framework */; };
+		89E01E2C76CFCC5A3A81767E /* CropRatio.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F0AF0438A964FE44585B95 /* CropRatio.swift */; };
+		F48393231A0351CE48D5A6E4 /* EditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C891A7670D7AC2ED58CDAA42 /* EditView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A27ED8508A044B97F2C8389E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DDBAF99EADC1502B7EB9D079 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3BF2B4ED96341FD2FD382414;
+			remoteInfo = BWPhotoFiltersExt;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7BD8ED1DFA1871C258023160 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				61E67EEE2319E8ABF6CE5626 /* BWPhotoFiltersExt.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0B43C685235A3AACEC4BC503 /* BWPhotoFiltersExt.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = BWPhotoFiltersExt.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		0F4F50E3AB41D02C32287186 /* Photos.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Photos.framework; path = System/Library/Frameworks/Photos.framework; sourceTree = SDKROOT; };
+		2114D54C4319D8B512FA956C /* BWPhotoFilters.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BWPhotoFilters.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		47490C40B9E37759A0FC42A4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/MainInterface.storyboard; sourceTree = "<group>"; };
+		4C20A40FFFFDCA792E939067 /* PhotoFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoFilter.swift; sourceTree = "<group>"; };
+		5EAFF7F7F0B16792DE5BCA39 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7687741ADAFBB987AA38445B /* PhotosUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PhotosUI.framework; path = System/Library/Frameworks/PhotosUI.framework; sourceTree = SDKROOT; };
+		76F7230A090EED21883542C5 /* PhotoEditingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoEditingViewController.swift; sourceTree = "<group>"; };
+		86BED172910A7C3B81CFBA4F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AC84C78A7368C5FC3879CD64 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C2D6BB106A1E672E226FA6F2 /* BWPhotoFiltersApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BWPhotoFiltersApp.swift; sourceTree = "<group>"; };
+		C891A7670D7AC2ED58CDAA42 /* EditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditView.swift; sourceTree = "<group>"; };
+		D0F0AF0438A964FE44585B95 /* CropRatio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CropRatio.swift; sourceTree = "<group>"; };
+		E851A5256C6BAE48CDDC5BB1 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7D3589475CDA0BD6C9264678 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6AB7AE05500F8D64775C341A /* PhotosUI.framework in Frameworks */,
+				1F4BFBEA564E063E153CD9A7 /* Photos.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0E087BFF8DE5ACAA02005969 /* BWPhotoFilters */ = {
+			isa = PBXGroup;
+			children = (
+				5EAFF7F7F0B16792DE5BCA39 /* Assets.xcassets */,
+				C2D6BB106A1E672E226FA6F2 /* BWPhotoFiltersApp.swift */,
+				E851A5256C6BAE48CDDC5BB1 /* ContentView.swift */,
+			);
+			path = BWPhotoFilters;
+			sourceTree = "<group>";
+		};
+		3C8B156E9502522F51C21D51 = {
+			isa = PBXGroup;
+			children = (
+				0E087BFF8DE5ACAA02005969 /* BWPhotoFilters */,
+				E29D8E0D42EEA154981D7914 /* BWPhotoFiltersExt */,
+				F47FB1A409B7E842B218702B /* Frameworks */,
+				D43EEE2AB8AFDDE1F3245CDB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D43EEE2AB8AFDDE1F3245CDB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2114D54C4319D8B512FA956C /* BWPhotoFilters.app */,
+				0B43C685235A3AACEC4BC503 /* BWPhotoFiltersExt.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E29D8E0D42EEA154981D7914 /* BWPhotoFiltersExt */ = {
+			isa = PBXGroup;
+			children = (
+				86BED172910A7C3B81CFBA4F /* Assets.xcassets */,
+				D0F0AF0438A964FE44585B95 /* CropRatio.swift */,
+				C891A7670D7AC2ED58CDAA42 /* EditView.swift */,
+				AC84C78A7368C5FC3879CD64 /* Info.plist */,
+				76F7230A090EED21883542C5 /* PhotoEditingViewController.swift */,
+				4C20A40FFFFDCA792E939067 /* PhotoFilter.swift */,
+				ACC8C39550D17B48EBB0A925 /* MainInterface.storyboard */,
+			);
+			path = BWPhotoFiltersExt;
+			sourceTree = "<group>";
+		};
+		F47FB1A409B7E842B218702B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				0F4F50E3AB41D02C32287186 /* Photos.framework */,
+				7687741ADAFBB987AA38445B /* PhotosUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3BF2B4ED96341FD2FD382414 /* BWPhotoFiltersExt */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E3BA621DABD7A133BA60F902 /* Build configuration list for PBXNativeTarget "BWPhotoFiltersExt" */;
+			buildPhases = (
+				DEEE086DFBE2BB072A8E6215 /* Sources */,
+				3A5ABA4E57FD2C07672030CA /* Resources */,
+				7D3589475CDA0BD6C9264678 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BWPhotoFiltersExt;
+			packageProductDependencies = (
+			);
+			productName = BWPhotoFiltersExt;
+			productReference = 0B43C685235A3AACEC4BC503 /* BWPhotoFiltersExt.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		520D38F263390FEEC57EE869 /* BWPhotoFilters */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B261A890D41771C9076645E0 /* Build configuration list for PBXNativeTarget "BWPhotoFilters" */;
+			buildPhases = (
+				18A09EC540533129F9638133 /* Sources */,
+				0BCA96F86376CE7DECB00092 /* Resources */,
+				7BD8ED1DFA1871C258023160 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0F5003AB76E5E66D5A504B4F /* PBXTargetDependency */,
+			);
+			name = BWPhotoFilters;
+			packageProductDependencies = (
+			);
+			productName = BWPhotoFilters;
+			productReference = 2114D54C4319D8B512FA956C /* BWPhotoFilters.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DDBAF99EADC1502B7EB9D079 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					3BF2B4ED96341FD2FD382414 = {
+						DevelopmentTeam = "";
+					};
+					520D38F263390FEEC57EE869 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 6EC063C6643A8B3858B743E7 /* Build configuration list for PBXProject "BWPhotoFilters" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 3C8B156E9502522F51C21D51;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D43EEE2AB8AFDDE1F3245CDB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				520D38F263390FEEC57EE869 /* BWPhotoFilters */,
+				3BF2B4ED96341FD2FD382414 /* BWPhotoFiltersExt */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0BCA96F86376CE7DECB00092 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				67FD08A0101E6CA41DABBC45 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3A5ABA4E57FD2C07672030CA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FE2F6AE213D79CF6CC17F94 /* Assets.xcassets in Resources */,
+				08978E2F6F57D676858ABAFD /* MainInterface.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		18A09EC540533129F9638133 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2731F2F0509BBE8D33B1B600 /* BWPhotoFiltersApp.swift in Sources */,
+				47ACD1F4CD556361F6258CA1 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DEEE086DFBE2BB072A8E6215 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89E01E2C76CFCC5A3A81767E /* CropRatio.swift in Sources */,
+				F48393231A0351CE48D5A6E4 /* EditView.swift in Sources */,
+				070250BCF55AAEC1C2635062 /* PhotoEditingViewController.swift in Sources */,
+				442592EE201F1665ADFE6953 /* PhotoFilter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0F5003AB76E5E66D5A504B4F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3BF2B4ED96341FD2FD382414 /* BWPhotoFiltersExt */;
+			targetProxy = A27ED8508A044B97F2C8389E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		ACC8C39550D17B48EBB0A925 /* MainInterface.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				47490C40B9E37759A0FC42A4 /* Base */,
+			);
+			name = MainInterface.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		60C39965F4FBFC9B542066A2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Crop & Filter";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations~ipad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Chuck-Brant.BWPhotoFiltersV2";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		65BD3ADB3BD98AAFF8816D45 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Crop & Filter";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations~ipad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Chuck-Brant.BWPhotoFiltersV2";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		923342D5FEA0EDFE51427059 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		A66B4A02006D238E74D57760 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_DEBUG_DYLIB = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		B5971CB0A29373E5F5F8CA79 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BWPhotoFiltersExt/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Chuck-Brant.BWPhotoFiltersV2.BWPhotoFiltersExt";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C64105D0D34A6BA831B2A44D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BWPhotoFiltersExt/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Chuck-Brant.BWPhotoFiltersV2.BWPhotoFiltersExt";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6EC063C6643A8B3858B743E7 /* Build configuration list for PBXProject "BWPhotoFilters" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				923342D5FEA0EDFE51427059 /* Debug */,
+				A66B4A02006D238E74D57760 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B261A890D41771C9076645E0 /* Build configuration list for PBXNativeTarget "BWPhotoFilters" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65BD3ADB3BD98AAFF8816D45 /* Debug */,
+				60C39965F4FBFC9B542066A2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E3BA621DABD7A133BA60F902 /* Build configuration list for PBXNativeTarget "BWPhotoFiltersExt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B5971CB0A29373E5F5F8CA79 /* Debug */,
+				C64105D0D34A6BA831B2A44D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DDBAF99EADC1502B7EB9D079 /* Project object */;
+}
