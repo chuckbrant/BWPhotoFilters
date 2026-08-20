@@ -45,3 +45,7 @@ Each filter defines RGB-to-gray weights (`CIColorMatrix`) plus a contrast/bright
 ## Tech
 
 SwiftUI · Core Image · PhotosUI Editing Extension (`PHEditingExtensionContext`)
+
+## AI assisted
+
+Claude
