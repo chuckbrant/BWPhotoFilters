@@ -7,27 +7,44 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		070250BCF55AAEC1C2635062 /* PhotoEditingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76F7230A090EED21883542C5 /* PhotoEditingViewController.swift */; };
-		08978E2F6F57D676858ABAFD /* MainInterface.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = ACC8C39550D17B48EBB0A925 /* MainInterface.storyboard */; };
-		1F4BFBEA564E063E153CD9A7 /* Photos.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0F4F50E3AB41D02C32287186 /* Photos.framework */; };
-		1FE2F6AE213D79CF6CC17F94 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 86BED172910A7C3B81CFBA4F /* Assets.xcassets */; };
+		23CABBE599B681BD64DDBF57 /* PhotosUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7687741ADAFBB987AA38445B /* PhotosUI.framework */; };
 		2731F2F0509BBE8D33B1B600 /* BWPhotoFiltersApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2D6BB106A1E672E226FA6F2 /* BWPhotoFiltersApp.swift */; };
-		442592EE201F1665ADFE6953 /* PhotoFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C20A40FFFFDCA792E939067 /* PhotoFilter.swift */; };
+		282379DBE4FBB5C609DC1A0E /* Photos.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0F4F50E3AB41D02C32287186 /* Photos.framework */; };
+		312A3ED96724A8E6701ECE9F /* EditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F6B87DE134FB8880B7160D /* EditView.swift */; };
+		34F2B1EFD8122F4D0E88D6E8 /* LightroomGrade.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDDD0EFFAEB25BADEC23F338 /* LightroomGrade.swift */; };
 		47ACD1F4CD556361F6258CA1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E851A5256C6BAE48CDDC5BB1 /* ContentView.swift */; };
-		61E67EEE2319E8ABF6CE5626 /* BWPhotoFiltersExt.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0B43C685235A3AACEC4BC503 /* BWPhotoFiltersExt.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		4C91566F8E516A72EF4C4BC8 /* CropRatio.swift in Sources */ = {isa = PBXBuildFile; fileRef = B323078DCDEDFE59BC17F7D7 /* CropRatio.swift */; };
+		4E473A99CA27E737C3728729 /* JPPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE01A92F24A4BE2D956AE202 /* JPPreset.swift */; };
+		61280E4EF9D1FF1F17FB976D /* FujifilmSimulation.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5E8E25E8C3AFC449AD2FDC /* FujifilmSimulation.swift */; };
 		67FD08A0101E6CA41DABBC45 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5EAFF7F7F0B16792DE5BCA39 /* Assets.xcassets */; };
-		6AB7AE05500F8D64775C341A /* PhotosUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7687741ADAFBB987AA38445B /* PhotosUI.framework */; };
-		89E01E2C76CFCC5A3A81767E /* CropRatio.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0F0AF0438A964FE44585B95 /* CropRatio.swift */; };
-		F48393231A0351CE48D5A6E4 /* EditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C891A7670D7AC2ED58CDAA42 /* EditView.swift */; };
+		6959C5A4D129DEF5CD1798DD /* PSPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4EABD9518FEFFDC1C2EEEE /* PSPreset.swift */; };
+		8000482250E8D734F538E260 /* JPPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE01A92F24A4BE2D956AE202 /* JPPreset.swift */; };
+		848F96FBBB804AB8E57CBFCD /* Photos.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0F4F50E3AB41D02C32287186 /* Photos.framework */; };
+		8656D8A33514E0712A895B9B /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A584B602F1A4C7A2897E990 /* ShareViewController.swift */; };
+		8D89466921628EC76A038CEE /* EditModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F32F6F00CDA4F27F0F8E1980 /* EditModel.swift */; };
+		93889FD3E10E5FBE594F4CFD /* CropRatio.swift in Sources */ = {isa = PBXBuildFile; fileRef = B323078DCDEDFE59BC17F7D7 /* CropRatio.swift */; };
+		97D0534B9C309585F796D566 /* FilmSimulation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 799AED12E4FB507031C80082 /* FilmSimulation.swift */; };
+		9B0C5BA970988FAE4DA2C242 /* EditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F6B87DE134FB8880B7160D /* EditView.swift */; };
+		9F967012695DC0C10B771420 /* EditModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F32F6F00CDA4F27F0F8E1980 /* EditModel.swift */; };
+		A03634F7586F2FF5457C86CD /* FilmSimulation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 799AED12E4FB507031C80082 /* FilmSimulation.swift */; };
+		A8CE854872CC99B5493CEDE8 /* LightroomLUT.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6E5E7BE1512C3CF28762C84 /* LightroomLUT.swift */; };
+		C8573CCA07BCAF615B1BF1E7 /* PhotosUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7687741ADAFBB987AA38445B /* PhotosUI.framework */; };
+		E05881C3E2F9182A56CDE4D5 /* PhotoFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A5095E4EF2FAD22697A8AA /* PhotoFilter.swift */; };
+		E67E859D9E6C11D28605F4FD /* PSPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D4EABD9518FEFFDC1C2EEEE /* PSPreset.swift */; };
+		E6C6A2F2C045913F0B8EC4C3 /* LightroomGrade.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDDD0EFFAEB25BADEC23F338 /* LightroomGrade.swift */; };
+		E6E6FE5D72F290A60F11C258 /* BWPhotoFiltersShare.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E584197012BF7E01358E65F8 /* BWPhotoFiltersShare.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F1DF795A24BE739E99FCB157 /* FujifilmSimulation.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5E8E25E8C3AFC449AD2FDC /* FujifilmSimulation.swift */; };
+		F6DEB5CD8EB6F7B8EC2397EF /* PhotoFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4A5095E4EF2FAD22697A8AA /* PhotoFilter.swift */; };
+		F8E19FE2D5E013302EE08B43 /* LightroomLUT.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6E5E7BE1512C3CF28762C84 /* LightroomLUT.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		A27ED8508A044B97F2C8389E /* PBXContainerItemProxy */ = {
+		243CC357B42C366C597550BF /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = DDBAF99EADC1502B7EB9D079 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 3BF2B4ED96341FD2FD382414;
-			remoteInfo = BWPhotoFiltersExt;
+			remoteGlobalIDString = 6DE51F21538C83D8D3758D9D;
+			remoteInfo = BWPhotoFiltersShare;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -38,7 +55,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				61E67EEE2319E8ABF6CE5626 /* BWPhotoFiltersExt.appex in Embed Foundation Extensions */,
+				E6E6FE5D72F290A60F11C258 /* BWPhotoFiltersShare.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -46,29 +63,43 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		0B43C685235A3AACEC4BC503 /* BWPhotoFiltersExt.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = BWPhotoFiltersExt.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		0F4F50E3AB41D02C32287186 /* Photos.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Photos.framework; path = System/Library/Frameworks/Photos.framework; sourceTree = SDKROOT; };
+		1790BDB4F7F1525860CD64A1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		2114D54C4319D8B512FA956C /* BWPhotoFilters.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BWPhotoFilters.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		47490C40B9E37759A0FC42A4 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/MainInterface.storyboard; sourceTree = "<group>"; };
-		4C20A40FFFFDCA792E939067 /* PhotoFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoFilter.swift; sourceTree = "<group>"; };
+		5D4EABD9518FEFFDC1C2EEEE /* PSPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PSPreset.swift; sourceTree = "<group>"; };
 		5EAFF7F7F0B16792DE5BCA39 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		7687741ADAFBB987AA38445B /* PhotosUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = PhotosUI.framework; path = System/Library/Frameworks/PhotosUI.framework; sourceTree = SDKROOT; };
-		76F7230A090EED21883542C5 /* PhotoEditingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoEditingViewController.swift; sourceTree = "<group>"; };
-		86BED172910A7C3B81CFBA4F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		AC84C78A7368C5FC3879CD64 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		799AED12E4FB507031C80082 /* FilmSimulation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilmSimulation.swift; sourceTree = "<group>"; };
+		8A584B602F1A4C7A2897E990 /* ShareViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		93F6B87DE134FB8880B7160D /* EditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditView.swift; sourceTree = "<group>"; };
+		B323078DCDEDFE59BC17F7D7 /* CropRatio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CropRatio.swift; sourceTree = "<group>"; };
 		C2D6BB106A1E672E226FA6F2 /* BWPhotoFiltersApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BWPhotoFiltersApp.swift; sourceTree = "<group>"; };
-		C891A7670D7AC2ED58CDAA42 /* EditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditView.swift; sourceTree = "<group>"; };
-		D0F0AF0438A964FE44585B95 /* CropRatio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CropRatio.swift; sourceTree = "<group>"; };
+		C4A5095E4EF2FAD22697A8AA /* PhotoFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoFilter.swift; sourceTree = "<group>"; };
+		CE5E8E25E8C3AFC449AD2FDC /* FujifilmSimulation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FujifilmSimulation.swift; sourceTree = "<group>"; };
+		E584197012BF7E01358E65F8 /* BWPhotoFiltersShare.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = BWPhotoFiltersShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E6E5E7BE1512C3CF28762C84 /* LightroomLUT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightroomLUT.swift; sourceTree = "<group>"; };
 		E851A5256C6BAE48CDDC5BB1 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		EDDD0EFFAEB25BADEC23F338 /* LightroomGrade.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LightroomGrade.swift; sourceTree = "<group>"; };
+		EE01A92F24A4BE2D956AE202 /* JPPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JPPreset.swift; sourceTree = "<group>"; };
+		F32F6F00CDA4F27F0F8E1980 /* EditModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		7D3589475CDA0BD6C9264678 /* Frameworks */ = {
+		2964428076BA95DEC7C200A6 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6AB7AE05500F8D64775C341A /* PhotosUI.framework in Frameworks */,
-				1F4BFBEA564E063E153CD9A7 /* Photos.framework in Frameworks */,
+				282379DBE4FBB5C609DC1A0E /* Photos.framework in Frameworks */,
+				23CABBE599B681BD64DDBF57 /* PhotosUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A36C7537092994B23CA3ED3D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				848F96FBBB804AB8E57CBFCD /* Photos.framework in Frameworks */,
+				C8573CCA07BCAF615B1BF1E7 /* PhotosUI.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -81,15 +112,34 @@
 				5EAFF7F7F0B16792DE5BCA39 /* Assets.xcassets */,
 				C2D6BB106A1E672E226FA6F2 /* BWPhotoFiltersApp.swift */,
 				E851A5256C6BAE48CDDC5BB1 /* ContentView.swift */,
+				B323078DCDEDFE59BC17F7D7 /* CropRatio.swift */,
+				F32F6F00CDA4F27F0F8E1980 /* EditModel.swift */,
+				93F6B87DE134FB8880B7160D /* EditView.swift */,
+				799AED12E4FB507031C80082 /* FilmSimulation.swift */,
+				CE5E8E25E8C3AFC449AD2FDC /* FujifilmSimulation.swift */,
+				EE01A92F24A4BE2D956AE202 /* JPPreset.swift */,
+				EDDD0EFFAEB25BADEC23F338 /* LightroomGrade.swift */,
+				E6E5E7BE1512C3CF28762C84 /* LightroomLUT.swift */,
+				C4A5095E4EF2FAD22697A8AA /* PhotoFilter.swift */,
+				5D4EABD9518FEFFDC1C2EEEE /* PSPreset.swift */,
 			);
 			path = BWPhotoFilters;
+			sourceTree = "<group>";
+		};
+		2B98ED3B7E9790496DE3F86C /* BWPhotoFiltersShare */ = {
+			isa = PBXGroup;
+			children = (
+				1790BDB4F7F1525860CD64A1 /* Info.plist */,
+				8A584B602F1A4C7A2897E990 /* ShareViewController.swift */,
+			);
+			path = BWPhotoFiltersShare;
 			sourceTree = "<group>";
 		};
 		3C8B156E9502522F51C21D51 = {
 			isa = PBXGroup;
 			children = (
 				0E087BFF8DE5ACAA02005969 /* BWPhotoFilters */,
-				E29D8E0D42EEA154981D7914 /* BWPhotoFiltersExt */,
+				2B98ED3B7E9790496DE3F86C /* BWPhotoFiltersShare */,
 				F47FB1A409B7E842B218702B /* Frameworks */,
 				D43EEE2AB8AFDDE1F3245CDB /* Products */,
 			);
@@ -99,23 +149,9 @@
 			isa = PBXGroup;
 			children = (
 				2114D54C4319D8B512FA956C /* BWPhotoFilters.app */,
-				0B43C685235A3AACEC4BC503 /* BWPhotoFiltersExt.appex */,
+				E584197012BF7E01358E65F8 /* BWPhotoFiltersShare.appex */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		E29D8E0D42EEA154981D7914 /* BWPhotoFiltersExt */ = {
-			isa = PBXGroup;
-			children = (
-				86BED172910A7C3B81CFBA4F /* Assets.xcassets */,
-				D0F0AF0438A964FE44585B95 /* CropRatio.swift */,
-				C891A7670D7AC2ED58CDAA42 /* EditView.swift */,
-				AC84C78A7368C5FC3879CD64 /* Info.plist */,
-				76F7230A090EED21883542C5 /* PhotoEditingViewController.swift */,
-				4C20A40FFFFDCA792E939067 /* PhotoFilter.swift */,
-				ACC8C39550D17B48EBB0A925 /* MainInterface.storyboard */,
-			);
-			path = BWPhotoFiltersExt;
 			sourceTree = "<group>";
 		};
 		F47FB1A409B7E842B218702B /* Frameworks */ = {
@@ -130,37 +166,19 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		3BF2B4ED96341FD2FD382414 /* BWPhotoFiltersExt */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = E3BA621DABD7A133BA60F902 /* Build configuration list for PBXNativeTarget "BWPhotoFiltersExt" */;
-			buildPhases = (
-				DEEE086DFBE2BB072A8E6215 /* Sources */,
-				3A5ABA4E57FD2C07672030CA /* Resources */,
-				7D3589475CDA0BD6C9264678 /* Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = BWPhotoFiltersExt;
-			packageProductDependencies = (
-			);
-			productName = BWPhotoFiltersExt;
-			productReference = 0B43C685235A3AACEC4BC503 /* BWPhotoFiltersExt.appex */;
-			productType = "com.apple.product-type.app-extension";
-		};
 		520D38F263390FEEC57EE869 /* BWPhotoFilters */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = B261A890D41771C9076645E0 /* Build configuration list for PBXNativeTarget "BWPhotoFilters" */;
 			buildPhases = (
 				18A09EC540533129F9638133 /* Sources */,
 				0BCA96F86376CE7DECB00092 /* Resources */,
+				A36C7537092994B23CA3ED3D /* Frameworks */,
 				7BD8ED1DFA1871C258023160 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				0F5003AB76E5E66D5A504B4F /* PBXTargetDependency */,
+				5919910B85F9B67023D76E46 /* PBXTargetDependency */,
 			);
 			name = BWPhotoFilters;
 			packageProductDependencies = (
@@ -169,6 +187,24 @@
 			productReference = 2114D54C4319D8B512FA956C /* BWPhotoFilters.app */;
 			productType = "com.apple.product-type.application";
 		};
+		6DE51F21538C83D8D3758D9D /* BWPhotoFiltersShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8A520979D52BE5398ECDF37A /* Build configuration list for PBXNativeTarget "BWPhotoFiltersShare" */;
+			buildPhases = (
+				3A1DD1B58DC6B04C0F4C3B4E /* Sources */,
+				2964428076BA95DEC7C200A6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BWPhotoFiltersShare;
+			packageProductDependencies = (
+			);
+			productName = BWPhotoFiltersShare;
+			productReference = E584197012BF7E01358E65F8 /* BWPhotoFiltersShare.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -176,13 +212,15 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
-				LastUpgradeCheck = 1430;
+				LastUpgradeCheck = 2660;
 				TargetAttributes = {
-					3BF2B4ED96341FD2FD382414 = {
-						DevelopmentTeam = "";
-					};
 					520D38F263390FEEC57EE869 = {
 						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					6DE51F21538C83D8D3758D9D = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
 					};
 				};
 			};
@@ -201,7 +239,7 @@
 			projectRoot = "";
 			targets = (
 				520D38F263390FEEC57EE869 /* BWPhotoFilters */,
-				3BF2B4ED96341FD2FD382414 /* BWPhotoFiltersExt */,
+				6DE51F21538C83D8D3758D9D /* BWPhotoFiltersShare */,
 			);
 		};
 /* End PBXProject section */
@@ -215,15 +253,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		3A5ABA4E57FD2C07672030CA /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				1FE2F6AE213D79CF6CC17F94 /* Assets.xcassets in Resources */,
-				08978E2F6F57D676858ABAFD /* MainInterface.storyboard in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -233,40 +262,46 @@
 			files = (
 				2731F2F0509BBE8D33B1B600 /* BWPhotoFiltersApp.swift in Sources */,
 				47ACD1F4CD556361F6258CA1 /* ContentView.swift in Sources */,
+				4C91566F8E516A72EF4C4BC8 /* CropRatio.swift in Sources */,
+				9F967012695DC0C10B771420 /* EditModel.swift in Sources */,
+				312A3ED96724A8E6701ECE9F /* EditView.swift in Sources */,
+				A03634F7586F2FF5457C86CD /* FilmSimulation.swift in Sources */,
+				F1DF795A24BE739E99FCB157 /* FujifilmSimulation.swift in Sources */,
+				4E473A99CA27E737C3728729 /* JPPreset.swift in Sources */,
+				E6C6A2F2C045913F0B8EC4C3 /* LightroomGrade.swift in Sources */,
+				A8CE854872CC99B5493CEDE8 /* LightroomLUT.swift in Sources */,
+				E67E859D9E6C11D28605F4FD /* PSPreset.swift in Sources */,
+				E05881C3E2F9182A56CDE4D5 /* PhotoFilter.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		DEEE086DFBE2BB072A8E6215 /* Sources */ = {
+		3A1DD1B58DC6B04C0F4C3B4E /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				89E01E2C76CFCC5A3A81767E /* CropRatio.swift in Sources */,
-				F48393231A0351CE48D5A6E4 /* EditView.swift in Sources */,
-				070250BCF55AAEC1C2635062 /* PhotoEditingViewController.swift in Sources */,
-				442592EE201F1665ADFE6953 /* PhotoFilter.swift in Sources */,
+				93889FD3E10E5FBE594F4CFD /* CropRatio.swift in Sources */,
+				8D89466921628EC76A038CEE /* EditModel.swift in Sources */,
+				9B0C5BA970988FAE4DA2C242 /* EditView.swift in Sources */,
+				97D0534B9C309585F796D566 /* FilmSimulation.swift in Sources */,
+				61280E4EF9D1FF1F17FB976D /* FujifilmSimulation.swift in Sources */,
+				8000482250E8D734F538E260 /* JPPreset.swift in Sources */,
+				34F2B1EFD8122F4D0E88D6E8 /* LightroomGrade.swift in Sources */,
+				F8E19FE2D5E013302EE08B43 /* LightroomLUT.swift in Sources */,
+				6959C5A4D129DEF5CD1798DD /* PSPreset.swift in Sources */,
+				F6DEB5CD8EB6F7B8EC2397EF /* PhotoFilter.swift in Sources */,
+				8656D8A33514E0712A895B9B /* ShareViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		0F5003AB76E5E66D5A504B4F /* PBXTargetDependency */ = {
+		5919910B85F9B67023D76E46 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 3BF2B4ED96341FD2FD382414 /* BWPhotoFiltersExt */;
-			targetProxy = A27ED8508A044B97F2C8389E /* PBXContainerItemProxy */;
+			target = 6DE51F21538C83D8D3758D9D /* BWPhotoFiltersShare */;
+			targetProxy = 243CC357B42C366C597550BF /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
-
-/* Begin PBXVariantGroup section */
-		ACC8C39550D17B48EBB0A925 /* MainInterface.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				47490C40B9E37759A0FC42A4 /* Base */,
-			);
-			name = MainInterface.storyboard;
-			sourceTree = "<group>";
-		};
-/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		60C39965F4FBFC9B542066A2 /* Release */ = {
@@ -276,8 +311,10 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Crop & Filter";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Used to save your edited photos back to your library.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				"INFOPLIST_KEY_UISupportedInterfaceOrientations~ipad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -285,7 +322,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "Chuck-Brant.BWPhotoFiltersV2";
 				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 2;
 			};
 			name = Release;
 		};
@@ -296,8 +333,10 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Crop & Filter";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Used to save your edited photos back to your library.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				"INFOPLIST_KEY_UISupportedInterfaceOrientations~ipad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -305,7 +344,26 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "Chuck-Brant.BWPhotoFiltersV2";
 				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		83763A5E9ED21499AF4FBA9B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BWPhotoFiltersShare/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Crop & Filter";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Used to save your edited photos back to your library.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "Chuck-Brant.BWPhotoFiltersV2.Share";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 2;
 			};
 			name = Debug;
 		};
@@ -342,6 +400,7 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
@@ -410,6 +469,7 @@
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
@@ -438,39 +498,22 @@
 			};
 			name = Release;
 		};
-		B5971CB0A29373E5F5F8CA79 /* Debug */ = {
+		D20DE096CAC2E99118F94FE8 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = BWPhotoFiltersExt/Info.plist;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BWPhotoFiltersShare/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Crop & Filter";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Used to save your edited photos back to your library.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "Chuck-Brant.BWPhotoFiltersV2.BWPhotoFiltersExt";
+				PRODUCT_BUNDLE_IDENTIFIER = "Chuck-Brant.BWPhotoFiltersV2.Share";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		C64105D0D34A6BA831B2A44D /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = BWPhotoFiltersExt/Info.plist;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = "Chuck-Brant.BWPhotoFiltersV2.BWPhotoFiltersExt";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 2;
 			};
 			name = Release;
 		};
@@ -486,20 +529,20 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
+		8A520979D52BE5398ECDF37A /* Build configuration list for PBXNativeTarget "BWPhotoFiltersShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83763A5E9ED21499AF4FBA9B /* Debug */,
+				D20DE096CAC2E99118F94FE8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		B261A890D41771C9076645E0 /* Build configuration list for PBXNativeTarget "BWPhotoFilters" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				65BD3ADB3BD98AAFF8816D45 /* Debug */,
 				60C39965F4FBFC9B542066A2 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Debug;
-		};
-		E3BA621DABD7A133BA60F902 /* Build configuration list for PBXNativeTarget "BWPhotoFiltersExt" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				B5971CB0A29373E5F5F8CA79 /* Debug */,
-				C64105D0D34A6BA831B2A44D /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

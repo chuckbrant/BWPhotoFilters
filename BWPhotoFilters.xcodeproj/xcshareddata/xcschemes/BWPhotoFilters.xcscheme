@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1430"
+   LastUpgradeVersion = "2660"
    version = "1.7">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -29,9 +29,9 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "3BF2B4ED96341FD2FD382414"
-               BuildableName = "BWPhotoFiltersExt.appex"
-               BlueprintName = "BWPhotoFiltersExt"
+               BlueprintIdentifier = "6DE51F21538C83D8D3758D9D"
+               BuildableName = "BWPhotoFiltersShare.appex"
+               BlueprintName = "BWPhotoFiltersShare"
                ReferencedContainer = "container:BWPhotoFilters.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>

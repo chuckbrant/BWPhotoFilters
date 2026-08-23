@@ -32,4 +32,11 @@ enum CropRatio: String, CaseIterable, Identifiable, Codable {
         case .r65x24:  return "65:24"
         }
     }
+
+    /// "5:7" -> "7:5". Used when the ratio is flipped between portrait/landscape.
+    var flippedLabel: String {
+        let parts = label.split(separator: ":")
+        guard parts.count == 2 else { return label }
+        return "\(parts[1]):\(parts[0])"
+    }
 }

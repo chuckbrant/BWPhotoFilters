@@ -5,6 +5,12 @@ options:
     iOS: "17.0"
   developmentLanguage: en
 
+# Silences Xcode's "Update to recommended settings" prompt, which otherwise
+# fires because XcodeGen's default LastUpgradeCheck lags behind the installed
+# Xcode version. Bump this when upgrading Xcode.
+attributes:
+  LastUpgradeCheck: "2660"
+
 settings:
   base:
     SWIFT_VERSION: "5.0"
@@ -12,6 +18,7 @@ settings:
     MARKETING_VERSION: "1.0"
     CURRENT_PROJECT_VERSION: "1"
     ENABLE_DEBUG_DYLIB: NO
+    CODE_SIGN_STYLE: Automatic
 
 targets:
   BWPhotoFilters:
@@ -26,33 +33,69 @@ targets:
         INFOPLIST_KEY_CFBundleDisplayName: "Crop & Filter"
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
         INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        # Standalone app: picks a photo via PhotosPicker (no library-read
+        # permission needed for that) and saves the result as a new asset,
+        # which only needs "Add Photos" permission.
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "Used to save your edited photos back to your library."
+        # iPad only. Xcode's orientation-support check wants both the generic
+        # key and the ~ipad idiom override present, or it warns unless
+        # UIRequiresFullScreen is set.
+        TARGETED_DEVICE_FAMILY: "2"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
         INFOPLIST_KEY_UISupportedInterfaceOrientations~ipad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
     dependencies:
-      - target: BWPhotoFiltersExt
+      - sdk: Photos.framework
+      - sdk: PhotosUI.framework
+      - target: BWPhotoFiltersShare
         embed: true
 
-  BWPhotoFiltersExt:
+  # Share Extension: makes the app show up in Photos' (and other apps') share
+  # sheet as a destination for a single image. Reuses the same editor/model/
+  # renderer sources as the host app and saves via PHAssetCreationRequest, the
+  # same path the standalone app uses — it never goes through
+  # PHContentEditingOutput, so it's unaffected by the old editing-extension bug.
+  BWPhotoFiltersShare:
     type: app-extension
     platform: iOS
     sources:
-      - path: BWPhotoFiltersExt
+      - path: BWPhotoFiltersShare
+      - path: BWPhotoFilters/EditModel.swift
+      - path: BWPhotoFilters/EditView.swift
+      - path: BWPhotoFilters/CropRatio.swift
+      - path: BWPhotoFilters/PhotoFilter.swift
+      - path: BWPhotoFilters/FilmSimulation.swift
+      - path: BWPhotoFilters/FujifilmSimulation.swift
+      - path: BWPhotoFilters/PSPreset.swift
+      - path: BWPhotoFilters/JPPreset.swift
+      - path: BWPhotoFilters/LightroomGrade.swift
+      - path: BWPhotoFilters/LightroomLUT.swift
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: Chuck-Brant.BWPhotoFiltersV2.BWPhotoFiltersExt
-        GENERATE_INFOPLIST_FILE: NO
-        INFOPLIST_FILE: BWPhotoFiltersExt/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: Chuck-Brant.BWPhotoFiltersV2.Share
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Crop & Filter"
         SKIP_INSTALL: YES
-        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "2"
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "Used to save your edited photos back to your library."
+    info:
+      path: BWPhotoFiltersShare/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareViewController
+          NSExtensionAttributes:
+            NSExtensionActivationRule:
+              NSExtensionActivationSupportsImageWithMaxCount: 1
     dependencies:
-      - sdk: PhotosUI.framework
       - sdk: Photos.framework
+      - sdk: PhotosUI.framework
 
 schemes:
   BWPhotoFilters:
     build:
       targets:
         BWPhotoFilters: all
-        BWPhotoFiltersExt: all
+        BWPhotoFiltersShare: all
     run:
       config: Debug
     test:
@@ -63,10 +106,3 @@ schemes:
       config: Debug
     archive:
       config: Release
-
-  BWPhotoFiltersExt:
-    build:
-      targets:
-        BWPhotoFiltersExt: all
-    run:
-      config: Debug
