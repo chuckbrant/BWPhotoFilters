@@ -1,4 +1,4 @@
-name: BWPhotoFilters
+name: iPadPhotoFilters
 options:
   bundleIdPrefix: Chuck-Brant
   deploymentTarget:
@@ -21,14 +21,14 @@ settings:
     CODE_SIGN_STYLE: Automatic
 
 targets:
-  BWPhotoFilters:
+  iPadPhotoFilters:
     type: application
     platform: iOS
     sources:
-      - path: BWPhotoFilters
+      - path: iPadPhotoFilters
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: Chuck-Brant.BWPhotoFiltersV2
+        PRODUCT_BUNDLE_IDENTIFIER: Chuck-Brant.iPadPhotoFilters
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: "Crop & Filter"
         INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
@@ -46,7 +46,7 @@ targets:
     dependencies:
       - sdk: Photos.framework
       - sdk: PhotosUI.framework
-      - target: BWPhotoFiltersShare
+      - target: iPadPhotoFiltersShare
         embed: true
 
   # Share Extension: makes the app show up in Photos' (and other apps') share
@@ -54,31 +54,31 @@ targets:
   # renderer sources as the host app and saves via PHAssetCreationRequest, the
   # same path the standalone app uses — it never goes through
   # PHContentEditingOutput, so it's unaffected by the old editing-extension bug.
-  BWPhotoFiltersShare:
+  iPadPhotoFiltersShare:
     type: app-extension
     platform: iOS
     sources:
-      - path: BWPhotoFiltersShare
-      - path: BWPhotoFilters/EditModel.swift
-      - path: BWPhotoFilters/EditView.swift
-      - path: BWPhotoFilters/CropRatio.swift
-      - path: BWPhotoFilters/PhotoFilter.swift
-      - path: BWPhotoFilters/FilmSimulation.swift
-      - path: BWPhotoFilters/FujifilmSimulation.swift
-      - path: BWPhotoFilters/PSPreset.swift
-      - path: BWPhotoFilters/JPPreset.swift
-      - path: BWPhotoFilters/LightroomGrade.swift
-      - path: BWPhotoFilters/LightroomLUT.swift
+      - path: iPadPhotoFiltersShare
+      - path: iPadPhotoFilters/EditModel.swift
+      - path: iPadPhotoFilters/EditView.swift
+      - path: iPadPhotoFilters/CropRatio.swift
+      - path: iPadPhotoFilters/PhotoFilter.swift
+      - path: iPadPhotoFilters/FilmSimulation.swift
+      - path: iPadPhotoFilters/FujifilmSimulation.swift
+      - path: iPadPhotoFilters/PSPreset.swift
+      - path: iPadPhotoFilters/JPPreset.swift
+      - path: iPadPhotoFilters/LightroomGrade.swift
+      - path: iPadPhotoFilters/LightroomLUT.swift
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: Chuck-Brant.BWPhotoFiltersV2.Share
+        PRODUCT_BUNDLE_IDENTIFIER: Chuck-Brant.iPadPhotoFilters.Share
         GENERATE_INFOPLIST_FILE: YES
         INFOPLIST_KEY_CFBundleDisplayName: "Crop & Filter"
         SKIP_INSTALL: YES
         TARGETED_DEVICE_FAMILY: "2"
         INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "Used to save your edited photos back to your library."
     info:
-      path: BWPhotoFiltersShare/Info.plist
+      path: iPadPhotoFiltersShare/Info.plist
       properties:
         NSExtension:
           NSExtensionPointIdentifier: com.apple.share-services
@@ -91,11 +91,11 @@ targets:
       - sdk: PhotosUI.framework
 
 schemes:
-  BWPhotoFilters:
+  iPadPhotoFilters:
     build:
       targets:
-        BWPhotoFilters: all
-        BWPhotoFiltersShare: all
+        iPadPhotoFilters: all
+        iPadPhotoFiltersShare: all
     run:
       config: Debug
     test:

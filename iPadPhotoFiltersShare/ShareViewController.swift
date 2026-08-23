@@ -55,7 +55,7 @@ final class ShareViewController: UIViewController {
         let editorView = ShareEditorView(
             model: model,
             onCancel: { [weak self] in
-                self?.extensionContext?.cancelRequest(withError: NSError(domain: "BWPhotoFiltersShare", code: 0))
+                self?.extensionContext?.cancelRequest(withError: NSError(domain: "iPadPhotoFiltersShare", code: 0))
             },
             onSaved: { [weak self] in
                 self?.extensionContext?.completeRequest(returningItems: nil)
@@ -72,7 +72,7 @@ final class ShareViewController: UIViewController {
 
     private func close(error message: String) {
         extensionContext?.cancelRequest(withError: NSError(
-            domain: "BWPhotoFiltersShare", code: 1,
+            domain: "iPadPhotoFiltersShare", code: 1,
             userInfo: [NSLocalizedDescriptionKey: message]
         ))
     }

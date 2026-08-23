@@ -4,7 +4,7 @@ import CoreImage
 import Photos
 import os.log
 
-private let logger = Logger(subsystem: "Chuck-Brant.BWPhotoFiltersV2", category: "save")
+private let logger = Logger(subsystem: "Chuck-Brant.iPadPhotoFilters", category: "save")
 
 /// Matches BW's camera pipeline (BWMetalView.swift): disabling the working color space
 /// makes CIColorMatrix/CIColorControls operate directly on device RGB instead of Core

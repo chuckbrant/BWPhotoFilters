@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct BWPhotoFiltersApp: App {
+struct iPadPhotoFiltersApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()

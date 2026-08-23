@@ -15,10 +15,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "520D38F263390FEEC57EE869"
-               BuildableName = "BWPhotoFilters.app"
-               BlueprintName = "BWPhotoFilters"
-               ReferencedContainer = "container:BWPhotoFilters.xcodeproj">
+               BlueprintIdentifier = "FE189E9DE6C0941B5E672749"
+               BuildableName = "iPadPhotoFilters.app"
+               BlueprintName = "iPadPhotoFilters"
+               ReferencedContainer = "container:iPadPhotoFilters.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -29,10 +29,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "6DE51F21538C83D8D3758D9D"
-               BuildableName = "BWPhotoFiltersShare.appex"
-               BlueprintName = "BWPhotoFiltersShare"
-               ReferencedContainer = "container:BWPhotoFilters.xcodeproj">
+               BlueprintIdentifier = "D8A70B131966111993D12940"
+               BuildableName = "iPadPhotoFiltersShare.appex"
+               BlueprintName = "iPadPhotoFiltersShare"
+               ReferencedContainer = "container:iPadPhotoFilters.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -46,10 +46,10 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "520D38F263390FEEC57EE869"
-            BuildableName = "BWPhotoFilters.app"
-            BlueprintName = "BWPhotoFilters"
-            ReferencedContainer = "container:BWPhotoFilters.xcodeproj">
+            BlueprintIdentifier = "FE189E9DE6C0941B5E672749"
+            BuildableName = "iPadPhotoFilters.app"
+            BlueprintName = "iPadPhotoFilters"
+            ReferencedContainer = "container:iPadPhotoFilters.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
       <Testables>
@@ -71,10 +71,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "520D38F263390FEEC57EE869"
-            BuildableName = "BWPhotoFilters.app"
-            BlueprintName = "BWPhotoFilters"
-            ReferencedContainer = "container:BWPhotoFilters.xcodeproj">
+            BlueprintIdentifier = "FE189E9DE6C0941B5E672749"
+            BuildableName = "iPadPhotoFilters.app"
+            BlueprintName = "iPadPhotoFilters"
+            ReferencedContainer = "container:iPadPhotoFilters.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>
@@ -90,10 +90,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "520D38F263390FEEC57EE869"
-            BuildableName = "BWPhotoFilters.app"
-            BlueprintName = "BWPhotoFilters"
-            ReferencedContainer = "container:BWPhotoFilters.xcodeproj">
+            BlueprintIdentifier = "FE189E9DE6C0941B5E672749"
+            BuildableName = "iPadPhotoFilters.app"
+            BlueprintName = "iPadPhotoFilters"
+            ReferencedContainer = "container:iPadPhotoFilters.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>

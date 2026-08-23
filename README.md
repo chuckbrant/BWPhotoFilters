@@ -1,4 +1,4 @@
-# Crop & Filter (BWPhotoFilters)
+# Crop & Filter (iPadPhotoFilters)
 
 An iOS app for cropping and color-grading photos with a stack of five independent filter/preset categories, modeled on real film stocks, digital film simulations, and Lightroom/ACR presets. Every category applies on top of the others, so a shot can be a Portra 400 film sim, a Fujifilm Classic Chrome sim, a Lightroom look, and a red B&W filter all at once.
 
@@ -43,8 +43,8 @@ Three different techniques, matched to what each filter category is approximatin
 ## Project structure
 
 ```
-BWPhotoFilters/             Main app (SwiftUI)
-  ├── BWPhotoFiltersApp.swift        App entry point
+iPadPhotoFilters/             Main app (SwiftUI)
+  ├── iPadPhotoFiltersApp.swift        App entry point
   ├── ContentView.swift              Photo picker + save flow
   ├── EditModel.swift                State, crop math, render pipeline, save
   ├── EditView.swift                 Tabbed picker UI, crop overlay, drag/resize gestures
@@ -56,7 +56,7 @@ BWPhotoFilters/             Main app (SwiftUI)
   ├── LightroomGrade.swift           Shared per-pixel grade model (tone curves, HSL, split-toning)
   ├── LightroomLUT.swift             CIColorCube builder/cache for LightroomGrade
   └── CropRatio.swift                Aspect ratio presets
-BWPhotoFiltersShare/         Share Extension — same editor, launched from the system share sheet
+iPadPhotoFiltersShare/         Share Extension — same editor, launched from the system share sheet
 project.yml                  XcodeGen project spec
 ```
 
@@ -70,10 +70,10 @@ project.yml                  XcodeGen project spec
 
 ```bash
 xcodegen generate
-open BWPhotoFilters.xcodeproj
+open iPadPhotoFilters.xcodeproj
 ```
 
-Set your own Development Team in **Signing & Capabilities** for both the `BWPhotoFilters` and `BWPhotoFiltersShare` targets before running on a device.
+Set your own Development Team in **Signing & Capabilities** for both the `iPadPhotoFilters` and `iPadPhotoFiltersShare` targets before running on a device.
 
 ## Tech
 
