@@ -2,6 +2,8 @@
 
 An iOS app for cropping and color-grading photos with a stack of five independent filter/preset categories, modeled on real film stocks, digital film simulations, and Lightroom/ACR presets. Every category applies on top of the others, so a shot can be a Portra 400 film sim, a Fujifilm Classic Chrome sim, a Lightroom look, and a red B&W filter all at once.
 
+![Film Sims tab, applying Portra 400 to a photo](screenshots/film-sims.jpg)
+
 ## What it does
 
 - **Choose a photo** from the library via `PhotosPicker`, or **share a photo in** from Photos (or any app's share sheet) directly into the editor via the bundled Share Extension.
